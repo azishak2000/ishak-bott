@@ -1,0 +1,62 @@
+{
+  "bot": {
+    "username": "ISHA_BOT_2",
+    "type": "offline"
+  },
+  "bot-account": {
+    "username": "ISHA_BOT_2",
+    "type": "offline"
+  },
+  "server": {
+    "ip": "isha57.aternos.me",
+    "port": 11206,
+    "version": "1.12.1"
+  },
+  "position": {
+    "enabled": false,
+    "x": 5,
+    "y": 0,
+    "z": 5
+  },
+  "utils": {
+    "auto-auth": {
+      "enabled": false,
+      "password": ""
+    },
+    "anti-afk": {
+      "enabled": true,
+      "sneak": true,
+      "movement": true,
+      "aggressive": true,
+      "hyper-active": true
+    },
+    "chat-messages": {
+      "enabled": true,
+      "repeat": true,
+      "repeat-delay": 90,
+      "messages": [
+        "Bot 2 online!",
+        "Keeping server active",
+        "Second bot reporting in",
+        "Bot 2 here for backup",
+        "Dual bot system active!"
+      ]
+    },
+    "chat-log": true,
+    "auto-reconnect": true,
+    "auto-recconect-delay": 8000,
+    "sleep-mode": {
+      "enabled": true,
+      "auto-nightfall": true
+    },
+    "backup-mode": {
+      "enabled": true,
+      "primary-bot-check": true
+    }
+  },
+  "performance": {
+    "memory-optimization": true,
+    "connection-retry": 3,
+    "health-check-interval": 30000
+  }
+}
